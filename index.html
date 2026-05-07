@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>萝卜狗 · Discord 时区报时机器人</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ED7117 0%, #F4A261 100%);
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    color: #2b2b2b;
+    padding: 24px;
+  }
+  .card {
+    background: #fff; border-radius: 18px; padding: 48px 56px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.15); max-width: 540px; text-align: center;
+  }
+  h1 { font-size: 2.4rem; margin-bottom: 8px; }
+  .tag { color: #ED7117; font-weight: 600; margin-bottom: 24px; }
+  p.desc { line-height: 1.7; color: #555; margin-bottom: 32px; }
+  ul { text-align: left; margin: 0 auto 32px; max-width: 380px; line-height: 2; color: #444; }
+  .btn {
+    display: inline-block; background: #5865F2; color: #fff;
+    padding: 14px 36px; font-size: 1.1rem; font-weight: 600;
+    border-radius: 10px; text-decoration: none;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(88,101,242,.4); }
+  .examples {
+    background: #f7f7f7; border-radius: 10px; padding: 16px 20px;
+    margin: 0 auto 32px; max-width: 420px; text-align: left;
+    font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+    font-size: .9rem; color: #444; line-height: 1.8;
+  }
+  footer { margin-top: 28px; font-size: .85rem; color: #999; }
+  @media (max-width: 600px) {
+    .card { padding: 32px 24px; }
+    h1 { font-size: 1.9rem; }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>🥕 萝卜狗</h1>
+    <div class="tag">一只会报时的胡萝卜狗</div>
+    <p class="desc">在 Discord 群里聊到时间时，自动按你的时区换算成 Discord 原生时间戳，所有人都看到自己本地的时间。</p>
+
+    <ul>
+      <li>提到「萝卜狗」三个字才会回应，不打扰日常聊天</li>
+      <li>「明天下午三点」「今晚五点半」「周五晚八点」自动识别</li>
+      <li>一句话设时区：「萝卜狗，我的时区是xxx」</li>
+      <li>支持 400+ 国家 / 城市 / 美国州的时区别名</li>
+      <li>没设时区会温柔提醒你</li>
+    </ul>
+
+    <div class="examples">
+      <div>👤 萝卜狗，我的时区是上海</div>
+      <div>🥕 已经设置好了哦 🐶（Asia/Shanghai）</div>
+      <br>
+      <div>👤 萝卜狗，今晚五点半在线</div>
+      <div>🥕 让萝卜狗报时</div>
+      <div>🥕 2026年5月7日 周四 17:30 （5小时后）</div>
+    </div>
+
+    <a class="btn"
+       href="https://discord.com/oauth2/authorize?client_id=1465869903083995138&permissions=8&integration_type=0&scope=bot+applications.commands"
+       target="_blank" rel="noopener">
+      添加到我的服务器
+    </a>
+
+    <footer>用 🥕 和 Python 制作</footer>
+  </div>
+</body>
+</html>
